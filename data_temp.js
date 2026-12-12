@@ -61,7 +61,7 @@ allLectures.push({
       "en": "Measurement of body temperature",
       "ar": "قياس حرارة الجسم"
      },
-     "src": "img/thermometer"
+     "src": "img/thermometer.png"
     }
    ]
   },
@@ -225,7 +225,7 @@ allLectures.push({
       "en": "Physiological variations",
       "ar": "التغيرات الفسيولوجية"
      },
-     "src": "img/thermometer"
+     "src": "img/thermometer.png"
     }
    ]
   }
@@ -255,7 +255,7 @@ allLectures.push({
     "en": "The mercury thermometer measures body temperature.",
     "ar": "الـmercury thermometer بيقيس حرارة الجسم."
    },
-   "img": "img/thermometer"
+   "img": "img/thermometer.png"
   },
   {
    "q": {
