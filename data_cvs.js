@@ -50,7 +50,7 @@ allLectures.push({
       "en": "Electrocardiogram",
       "ar": "تخطيط القلب"
      },
-     "src": "img/ecg_plain"
+     "src": "img/ecg_plain.png"
     }
    ]
   },
@@ -110,7 +110,7 @@ allLectures.push({
       "en": "Waves of the ECG",
       "ar": "موجات التخطيط"
      },
-     "src": "img/ecg_arrows"
+     "src": "img/ecg_arrows.png"
     }
    ]
   },
@@ -159,7 +159,7 @@ allLectures.push({
       "en": "Intervals and segments",
       "ar": "الفترات والأجزاء"
      },
-     "src": "img/ecg_intervals"
+     "src": "img/ecg_intervals.png"
     }
    ]
   },
@@ -197,7 +197,7 @@ allLectures.push({
       "en": "ECG leads",
       "ar": "أطراف التخطيط"
      },
-     "src": "img/ecg_bipolar"
+     "src": "img/ecg_bipolar.png"
     },
     {
      "type": "image",
@@ -205,7 +205,7 @@ allLectures.push({
       "en": "ECG leads",
       "ar": "أطراف التخطيط"
      },
-     "src": "img/ecg_augmented"
+     "src": "img/ecg_augmented.png"
     }
    ]
   },
@@ -265,7 +265,7 @@ allLectures.push({
       "en": "Pulse rate",
       "ar": "معدل النبض"
      },
-     "src": "img/pulse_wrist"
+     "src": "img/pulse_wrist.png"
     }
    ]
   },
@@ -336,7 +336,7 @@ allLectures.push({
       "en": "Arterial blood pressure",
       "ar": "ضغط الدم الشرياني"
      },
-     "src": "img/sphygmo"
+     "src": "img/sphygmo.png"
     },
     {
      "type": "image",
@@ -344,7 +344,7 @@ allLectures.push({
       "en": "Arterial blood pressure",
       "ar": "ضغط الدم الشرياني"
      },
-     "src": "img/bp_palpatory"
+     "src": "img/bp_palpatory.png"
     },
     {
      "type": "image",
@@ -352,7 +352,7 @@ allLectures.push({
       "en": "Arterial blood pressure",
       "ar": "ضغط الدم الشرياني"
      },
-     "src": "img/bp_auscult"
+     "src": "img/bp_auscult.png"
     }
    ]
   }
@@ -382,7 +382,7 @@ allLectures.push({
     "en": "The tracing is the electrocardiogram; the machine that records it is the electrocardiograph.",
     "ar": "الرسم اسمه ECG، والجهاز اللي بيسجله اسمه electrocardiograph."
    },
-   "img": "img/ecg_plain"
+   "img": "img/ecg_plain.png"
   },
   {
    "q": {
@@ -458,7 +458,7 @@ allLectures.push({
     "en": "Upward: P, R, T. Downward: Q, S.",
     "ar": "لفوق: P وR وT. لتحت: Q وS."
    },
-   "img": "img/ecg_plain"
+   "img": "img/ecg_plain.png"
   },
   {
    "q": {
@@ -484,7 +484,7 @@ allLectures.push({
     "en": "Downward: Q and S. Upward: P, R, T.",
     "ar": "لتحت: Q وS. لفوق: P وR وT."
    },
-   "img": "img/ecg_plain"
+   "img": "img/ecg_plain.png"
   },
   {
    "q": {
@@ -510,7 +510,7 @@ allLectures.push({
     "en": "The first small upward wave is the P wave.",
     "ar": "أول موجة صغيرة لفوق هي P."
    },
-   "img": "img/ecg_arrows"
+   "img": "img/ecg_arrows.png"
   },
   {
    "q": {
@@ -586,7 +586,7 @@ allLectures.push({
     "en": "The last wave, after the QRS, is the T wave.",
     "ar": "آخر موجة بعد QRS هي T."
    },
-   "img": "img/ecg_arrows"
+   "img": "img/ecg_arrows.png"
   },
   {
    "q": {
@@ -637,7 +637,7 @@ allLectures.push({
     "en": "The sharp spike is the QRS complex.",
     "ar": "الشكل الحاد ده هو QRS."
    },
-   "img": "img/ecg_qrs"
+   "img": "img/ecg_qrs.png"
   },
   {
    "q": {
@@ -763,7 +763,7 @@ allLectures.push({
     "en": "Interval 1 runs from P to the start of QRS.",
     "ar": "الفترة 1 من P لبداية QRS."
    },
-   "img": "img/ecg_intervals"
+   "img": "img/ecg_intervals.png"
   },
   {
    "q": {
@@ -914,7 +914,7 @@ allLectures.push({
     "en": "Interval 2 spans the whole QRS and T.",
     "ar": "الفترة 2 بتشمل QRS وT كلهم."
    },
-   "img": "img/ecg_intervals"
+   "img": "img/ecg_intervals.png"
   },
   {
    "q": {
@@ -990,7 +990,7 @@ allLectures.push({
     "en": "Segment 3 lies between S and T.",
     "ar": "الجزء 3 بين S وT."
    },
-   "img": "img/ecg_intervals"
+   "img": "img/ecg_intervals.png"
   },
   {
    "q": {
@@ -1116,7 +1116,7 @@ allLectures.push({
     "en": "Leads I, II and III between the limbs are the bipolar leads.",
     "ar": "I وII وIII بين الأطراف هي الـbipolar leads."
    },
-   "img": "img/ecg_bipolar"
+   "img": "img/ecg_bipolar.png"
   },
   {
    "q": {
@@ -1217,7 +1217,7 @@ allLectures.push({
     "en": "aVR, aVL and aVF are the augmented limb leads.",
     "ar": "aVR وaVL وaVF هي الأطراف المعززة."
    },
-   "img": "img/ecg_augmented"
+   "img": "img/ecg_augmented.png"
   },
   {
    "q": {
@@ -1318,7 +1318,7 @@ allLectures.push({
     "en": "The nurse is counting the radial pulse.",
     "ar": "الممرضة بتعد النبض من الـradial."
    },
-   "img": "img/pulse_wrist"
+   "img": "img/pulse_wrist.png"
   },
   {
    "q": {
@@ -1619,7 +1619,7 @@ allLectures.push({
     "en": "The radial pulse is felt at the wrist.",
     "ar": "النبض الـradial بيتحس في الرسغ."
    },
-   "img": "img/pulse_wrist"
+   "img": "img/pulse_wrist.png"
   },
   {
    "q": {
@@ -1670,7 +1670,7 @@ allLectures.push({
     "en": "The mercury column measures arterial pressure.",
     "ar": "عمود الزئبق بيقيس الضغط الشرياني."
    },
-   "img": "img/sphygmo"
+   "img": "img/sphygmo.png"
   },
   {
    "q": {
@@ -1696,7 +1696,7 @@ allLectures.push({
     "en": "The stethoscope is placed over the brachial artery.",
     "ar": "الـstethoscope بيتحط على الـbrachial artery."
    },
-   "img": "img/sphygmo"
+   "img": "img/sphygmo.png"
   },
   {
    "q": {
@@ -1797,7 +1797,7 @@ allLectures.push({
     "en": "The cuff is inflated and the pulse is felt with the fingers.",
     "ar": "الكفة بتتنفخ والنبض بيتحس بالصوابع."
    },
-   "img": "img/bp_palpatory"
+   "img": "img/bp_palpatory.png"
   },
   {
    "q": {
@@ -1898,7 +1898,7 @@ allLectures.push({
     "en": "The stethoscope over the brachial artery marks the auscultatory method.",
     "ar": "الـstethoscope على الـbrachial artery = الطريقة السمعية."
    },
-   "img": "img/bp_auscult"
+   "img": "img/bp_auscult.png"
   },
   {
    "q": {
@@ -2024,7 +2024,7 @@ allLectures.push({
     "en": "Normal adult reading is 120/80 mm Hg.",
     "ar": "الطبيعي 120/80."
    },
-   "img": "img/bp_cuff"
+   "img": "img/bp_cuff.png"
   },
   {
    "q": {
