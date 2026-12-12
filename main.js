@@ -222,9 +222,8 @@ function renderRevision() {
                     </div>`;
             } else if (b.type === 'image') {
                 branchesHTML += `
-                    <div class="rev-info-box" style="border-inline-start: 5px solid ${primaryColor};">
-                        <div class="rev-node-title" style="color: ${primaryColor};">${b.nodeTitle[currentLang]}</div>
-                        <img class="rev-img" src="${b.src}" alt="${b.nodeTitle['en']}" loading="lazy">
+                    <div class="rev-info-box rev-img-box" style="border-inline-start: 5px solid ${primaryColor};">
+                        <img class="rev-img" src="${b.src}" alt="figure" loading="lazy">
                     </div>`;
             } else if (b.type === 'flip' || b.type === 'reveal') {
                 branchesHTML += `
