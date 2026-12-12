@@ -50,7 +50,7 @@ allLectures.push({
       "en": "Urine analysis",
       "ar": "تحليل البول"
      },
-     "src": "img/urine_strip"
+     "src": "img/urine_strip.png"
     }
    ]
   },
@@ -88,7 +88,7 @@ allLectures.push({
       "en": "Clearance and glomerular filtration",
       "ar": "التصفية والترشيح الكبيبي"
      },
-     "src": "img/hematuria"
+     "src": "img/hematuria.png"
     }
    ]
   },
@@ -200,7 +200,7 @@ allLectures.push({
       "en": "Abnormal urine contents",
       "ar": "محتويات البول غير الطبيعية"
      },
-     "src": "img/urine_strip"
+     "src": "img/urine_strip.png"
     }
    ]
   }
