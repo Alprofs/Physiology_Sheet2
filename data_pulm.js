@@ -39,7 +39,7 @@ allLectures.push({
       "en": "Pulmonary function tests",
       "ar": "اختبارات وظائف الرئة"
      },
-     "src": "img/spiro_1"
+     "src": "img/spiro_1.png"
     }
    ]
   },
@@ -77,7 +77,7 @@ allLectures.push({
       "en": "Lung volumes",
       "ar": "أحجام الرئة"
      },
-     "src": "img/spiro_2"
+     "src": "img/spiro_2.png"
     },
     {
      "type": "info",
@@ -96,7 +96,7 @@ allLectures.push({
       "en": "Lung volumes",
       "ar": "أحجام الرئة"
      },
-     "src": "img/spiro_4"
+     "src": "img/spiro_4.png"
     }
    ]
   },
@@ -134,7 +134,7 @@ allLectures.push({
       "en": "Lung capacities",
       "ar": "سعات الرئة"
      },
-     "src": "img/spiro_5"
+     "src": "img/spiro_5.png"
     },
     {
      "type": "info",
@@ -164,7 +164,7 @@ allLectures.push({
       "en": "Lung capacities",
       "ar": "سعات الرئة"
      },
-     "src": "img/spiro_7"
+     "src": "img/spiro_7.png"
     },
     {
      "type": "info",
@@ -183,7 +183,7 @@ allLectures.push({
       "en": "Lung capacities",
       "ar": "سعات الرئة"
      },
-     "src": "img/spiro_8"
+     "src": "img/spiro_8.png"
     }
    ]
   }
@@ -213,7 +213,7 @@ allLectures.push({
     "en": "A lung volume tracing is a spirogram.",
     "ar": "رسم أحجام الرئة اسمه spirogram."
    },
-   "img": "img/spiro_1"
+   "img": "img/spiro_1.png"
   },
   {
    "q": {
@@ -264,7 +264,7 @@ allLectures.push({
     "en": "Region 1 is the small resting breath.",
     "ar": "المنطقة 1 هي النفس الصغير وقت الراحة."
    },
-   "img": "img/spiro_1"
+   "img": "img/spiro_1.png"
   },
   {
    "q": {
@@ -340,7 +340,7 @@ allLectures.push({
     "en": "Region 2 is the extra air taken after a normal inspiration.",
     "ar": "المنطقة 2 هي الهوا الزيادة بعد شهيق عادي."
    },
-   "img": "img/spiro_2"
+   "img": "img/spiro_2.png"
   },
   {
    "q": {
@@ -416,7 +416,7 @@ allLectures.push({
     "en": "Region 3 is the extra air expelled after a normal expiration.",
     "ar": "المنطقة 3 هي الهوا الزيادة اللي بيتطرد بعد زفير عادي."
    },
-   "img": "img/spiro_2"
+   "img": "img/spiro_2.png"
   },
   {
    "q": {
@@ -492,7 +492,7 @@ allLectures.push({
     "en": "Region 4 is the air that never leaves the lung.",
     "ar": "المنطقة 4 هي الهوا اللي مبيخرجش من الرئة."
    },
-   "img": "img/spiro_4"
+   "img": "img/spiro_4.png"
   },
   {
    "q": {
@@ -618,7 +618,7 @@ allLectures.push({
     "en": "Capacity 5 = tidal + inspiratory reserve.",
     "ar": "السعة 5 = tidal + IRV."
    },
-   "img": "img/spiro_5"
+   "img": "img/spiro_5.png"
   },
   {
    "q": {
@@ -719,7 +719,7 @@ allLectures.push({
     "en": "Capacity 6 is the air left after a normal breath out.",
     "ar": "السعة 6 هي الهوا الباقي بعد زفير عادي."
    },
-   "img": "img/spiro_5"
+   "img": "img/spiro_5.png"
   },
   {
    "q": {
@@ -820,7 +820,7 @@ allLectures.push({
     "en": "Capacity 7 is the biggest breath out after the biggest breath in.",
     "ar": "السعة 7 هي أكبر زفير بعد أكبر شهيق."
    },
-   "img": "img/spiro_7"
+   "img": "img/spiro_7.png"
   },
   {
    "q": {
@@ -1021,7 +1021,7 @@ allLectures.push({
     "en": "Capacity 8 is everything in the lung after the biggest breath in.",
     "ar": "السعة 8 هي كل حاجة في الرئة بعد أقصى شهيق."
    },
-   "img": "img/spiro_8"
+   "img": "img/spiro_8.png"
   },
   {
    "q": {
